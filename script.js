@@ -11,12 +11,6 @@ const linksData = [
         icon: "linkedin",
         description: "Explore pengalaman dan project saya"
     },
-    {
-        title: "Automation",
-        url: "https://linkedin.com/in/mhabibulloh",
-        icon: "Workflow",
-        description: "Coba Automation yang saya buat"
-    }
 ];
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -73,4 +67,5 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
 });
